@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">El impostor</string>
+    <string name="developer">GiuliEgidi</string>
+    <string name="developed">Developed by:</string>
+    <string name="version">Version 1.0.0</string>
+    <string name="logo_description">Logo de la aplicación</string>
+</resources>

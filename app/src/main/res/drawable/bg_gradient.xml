@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Fondo principal -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="270"
+                android:startColor="#0A0014"
+                android:centerColor="#5E003F"
+                android:endColor="#A01632"
+                android:centerY="0.6" />
+        </shape>
+    </item>
+
+    <!-- Borde neón fucsia -->
+    <item>
+        <shape android:shape="rectangle">
+            <stroke
+                android:width="3dp"
+                android:color="#FF4081" /> <!-- Rosa neón -->
+            <corners android:radius="28dp" />
+        </shape>
+    </item>
+
+    <!-- Brillo interior suave -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:gradientRadius="700dp"
+                android:centerColor="#10FF4081"
+                android:endColor="@android:color/transparent" />
+        </shape>
+    </item>
+</layer-list>
+
